@@ -18,6 +18,14 @@ bool StudentManager::removeStudent(int id) {
     return false;
 }
 
+bool StudentManager::addGradeTo(int id, double grade) {
+    Student* s = findById(id);
+    if (s == nullptr) {
+        return false;
+    }
+    return s->addGrade(grade);
+}
+
 Student* StudentManager::findById(int id) {
     for (auto& s : students) {
         if (s.getId() == id) {
@@ -26,3 +34,15 @@ Student* StudentManager::findById(int id) {
     }
     return nullptr;
 }
+
+int StudentManager::nextId() const {
+    int maxId = 0;
+    for (const auto& s : students) {
+        if (s.getId() > maxId) {
+            maxId = s.getId();
+        }
+    }
+    return maxId + 1;
+}
+
+const std::vector<Student>& StudentManager::getAll() const { return students; }
