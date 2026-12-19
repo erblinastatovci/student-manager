@@ -1,0 +1,13 @@
+# Build
+*.o
+*.exe
+app
+a.out
+build/
+
+# Te dhenat e programit
+students.txt
+
+# IDE
+.vscode/
+.idea/
