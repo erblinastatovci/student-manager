@@ -1,4 +1,5 @@
 #include "student.h"
+#include <numeric>
 
 Student::Student(int id, const std::string& name) : id(id), name(name) {}
 
@@ -17,3 +18,11 @@ bool Student::addGrade(double grade) {
 }
 
 const std::vector<double>& Student::getGrades() const { return grades; }
+
+double Student::getAverage() const {
+    if (grades.empty()) {
+        return 0.0;
+    }
+    double sum = std::accumulate(grades.begin(), grades.end(), 0.0);
+    return sum / grades.size();
+}
