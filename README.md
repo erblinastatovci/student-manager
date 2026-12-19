@@ -1,6 +1,6 @@
 # Student Manager
 
-Program në console, i shkruar në C++, për menaxhimin e studentëve dhe notave të tyre. Projekti u punua nga një ekip me 4 anëtarë, si detyrë për lëndën e Menaxhimit të Kodit Burimor dhe Bashkëpunimit në GitHub.
+Program në console, i shkruar në C++, për menaxhimin e studentëve dhe notave të tyre. Projekti u punua nga një ekip me 4 anëtarë, si detyrë për lëndën Veglat Bazë Softuerike.
 
 ## Çka bën programi
 
