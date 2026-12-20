@@ -1,4 +1,5 @@
 #include "analysis.h"
+#include <algorithm>
 #include <cctype>
 
 static std::string toLower(std::string text) {
@@ -17,4 +18,18 @@ std::vector<Student> searchByName(const std::vector<Student>& list, const std::s
         }
     }
     return result;
+}
+
+std::vector<Student> sortByAverage(std::vector<Student> list) {
+    std::sort(list.begin(), list.end(), [](const Student& a, const Student& b) {
+        return a.getAverage() > b.getAverage();
+    });
+    return list;
+}
+
+std::vector<Student> sortByName(std::vector<Student> list) {
+    std::sort(list.begin(), list.end(), [](const Student& a, const Student& b) {
+        return toLower(a.getName()) < toLower(b.getName());
+    });
+    return list;
 }
